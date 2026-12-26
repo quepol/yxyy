@@ -1,4 +1,4 @@
-@import url("/fonts/fonts.css");
+@import url("fonts/fonts.css");
 :root{--blue:#001f87;--yellow:#e8c82a}*{box-sizing:border-box}
 body{margin:0;font:18px/1.65 Figtree,system-ui,sans-serif;color:#222}
 h1,h2,h3,nav{font-family:Dosis,system-ui,sans-serif;letter-spacing:.08em}h1,h2,nav{text-transform:uppercase}
