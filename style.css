@@ -1,0 +1,12 @@
+@import url("/fonts/fonts.css");
+:root{--blue:#001f87;--yellow:#e8c82a}*{box-sizing:border-box}
+body{margin:0;font:18px/1.65 Figtree,system-ui,sans-serif;color:#222}
+h1,h2,h3,nav{font-family:Dosis,system-ui,sans-serif;letter-spacing:.08em}h1,h2,nav{text-transform:uppercase}
+header.hero{min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:2rem;text-align:center;background:var(--blue) center/cover}
+h1{line-height:1.25}.hero h1{background:var(--yellow);margin:0;padding:.4em .8em;letter-spacing:.12em;text-transform:uppercase}
+.hero p{background:var(--blue);color:#fff;margin:0;padding:.8em 1.4em}
+nav{background:var(--blue);padding:1rem;text-align:center}nav a{color:#fff;margin:0 1rem}
+main{max-width:42rem;margin:auto;padding:3rem 1.25rem}a{color:var(--blue)}
+h2{color:var(--blue);margin-top:3rem}
+.home header.hero{min-height:44vh;padding:1.5rem}.home main{padding-top:1rem}.home main h2:first-child{margin-top:0}.home nav{padding:.6rem}
+.pager{display:flex;justify-content:space-between;gap:2rem;margin-top:3rem;border-top:1px solid #ddd;padding-top:1rem}.pager a:last-child{margin-left:auto;text-align:right}img{max-width:100%;height:auto;display:block;margin:2rem auto}
