@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page moved | Yes and Yes Yes</title>
+<style>body{font-family:sans-serif;text-align:center;padding:4em 1em}</style>
+<script>
+(function () {
+  // Works at the domain root and at quepol.github.io/yxyy/
+  var path = location.pathname, base = path.indexOf('/yxyy/') === 0 ? '/yxyy/' : '/';
+  var p = path.slice(base.length).toLowerCase().replace(/(index\.html)?\/*$/, '');
+  var moved = {
+    'makers': 'made-with-yes/#makers',
+    'sneakpeek': 'partners/#sneakpeek',
+    'sneakpeak': 'partners/#sneakpeek',
+    'attendees': 'partners/#attendees',
+    'opportunities': 'partners/#opportunities',
+    'partner-faq': 'partners/#partner-faq',
+    'partnercontact': 'partners/#partnercontact',
+    'home': 'index-archive.html'
+  };
+  var to = moved.hasOwnProperty(p) ? moved[p] : (/^blog(\/|$)/.test(p) ? 'blog/' : 'index-archive.html');
+  location.replace(base + to);
+})();
+</script>
+</head>
+<body>
+<p>That page is no longer here.</p>
+<noscript><p><a href="/">Go to Yes and Yes Yes</a></p></noscript>
+</body>
+</html>
